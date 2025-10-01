@@ -1,0 +1,10 @@
+all:
+  children:
+    web:
+      hosts:
+        web-node:
+          ansible_host: 68.211.121.235
+          ansible_user: azureuser
+          ansible_ssh_private_key_file: /home/vagrant/.ssh/id_rsa
+          ansible_python_interpreter: /usr/bin/python3
+          ansible_ssh_common_args: -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o IdentitiesOnly=yes
